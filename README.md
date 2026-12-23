@@ -4,6 +4,8 @@ Permit fees, inspection fees, yearly volume and budget for the **City of Brooksv
 
 Compiled December 22, 2026 from documents on the city's website. Copies are in [`docs/`](docs/).
 
+[PDF version of this report](reports/brooksville-building-department-evaluation.pdf)
+
 ## Summary
 
 | Question | Answer | Confidence |
